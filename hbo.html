@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HBO Max | Home </title>
+    <link rel="stylesheet" href="hbo.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="#" class="logo">HBO<span>MAX</span></a>
+
+    <nav aria-label="Movie catalog">
+        <a href="#popular">Popular</a>
+        <a href="#popular">OSHAkur</a>
+        <a href="#originals">Netflix</a>
+        <a href="#prime-video">Prime Video</a>
+        <a href="#footer">About</a>
+    </nav>
+
+    <div class="nav-actions">
+        <input type="text" id="search" placeholder="Search titles..." aria-label="Search titles">
+        <button type="button" onclick="searchMovies()" aria-label="Search movie cards">Search</button>
+        <button type="button" onclick="signIn()">Sign In</button>
+        <button type="button" class="subscribe" onclick="subscribe()">Subscribe</button>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <h4>HBO ORIGINAL SERIES</h4>
+        <h1>THE LAST<br>FRONTIER</h1>
+
+        <p>
+            Discover a world of mystery, adventure
+            and unforgettable stories.
+        </p>
+
+        <div class="hero-buttons">
+            <button onclick="watchNow()">▶ WATCH NOW</button>
+            <button class="more" onclick="moreInfo()">ⓘ MORE INFO</button>
+        </div>
+    </div>
+</section>
+
+<main>
+
+    <section class="movie-section" id="popular">
+        <h2>OSHAkur Movies</h2>
+        <div class="movie-container">
+            <a class="movie-card" data-title="Drishyam: The Conclusion" href="https://www.oshakurfilms.com/watch/drishyam-the-conclusion" target="_blank" rel="noopener noreferrer"><div class="poster"><img src="https://m.media-amazon.com/images/M/MV5BMzJlNzY1MTQtM2VmMy00OWQ4LTk0ZDQtODZiODUwMWZkZWYyXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" alt="Drishyam: The Conclusion"></div><h3>Drishyam: The Conclusion</h3><p>Rocky Kimomo • Indian</p></a>
+            <a class="movie-card" data-title="Drishyam 2" href="https://www.oshakurfilms.com/watch/drishyam-2" target="_blank" rel="noopener noreferrer"><div class="poster"><img src="https://m.media-amazon.com/images/M/MV5BMDIwNjYyZDctMGZhZS00YzUzLWFiZWItNjc3YTg5MDY5M2M1XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" alt="Drishyam 2"></div><h3>Drishyam 2</h3><p>Rocky Kimomo • Indian</p></a>
+            <a class="movie-card" data-title="Drishyam" href="https://www.oshakurfilms.com/watch/drishyam" target="_blank" rel="noopener noreferrer"><div class="poster"><img src="https://m.media-amazon.com/images/M/MV5BMDRlZWFkMjEtYmYyZi00MmE5LWIzMzUtYmM2N2M5Y2UxZDJjXkEyXkFqcGc@._V1_.jpg" alt="Drishyam"></div><h3>Drishyam</h3><p>Rocky Kimomo • Indian</p></a>
+            <a class="movie-card" data-title="Way of the Warrior Kid" href="https://www.oshakurfilms.com/watch/way-of-the-warrior-kid" target="_blank" rel="noopener noreferrer"><div class="poster"><img src="https://m.media-amazon.com/images/M/MV5BYTE0ZWE3MzgtOTgwYS00MDY4LTgyNWYtMjRiZGFlMjgzYzYyXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" alt="Way of the Warrior Kid"></div><h3>Way of the Warrior Kid</h3><p>Rocky Kimomo • Action</p></a>
+            <a class="movie-card" data-title="Ready or Not 2: Here I Come" href="https://www.oshakurfilms.com/watch/ready-or-not-2-here-i-come" target="_blank" rel="noopener noreferrer"><div class="poster"><img src="https://lumiere-a.akamaihd.net/v1/images/image_54dd852c.jpeg" alt="Ready or Not 2: Here I Come"></div><h3>Ready or Not 2: Here I Come</h3><p>Gaheza Simba • Horror</p></a>
+            <a class="movie-card" data-title="The Murder Game" href="https://www.oshakurfilms.com/watch/the-murder-game" target="_blank" rel="noopener noreferrer"><div class="poster"><img src="https://m.media-amazon.com/images/M/MV5BMGY4MzZlZDctYzMxYS00OTVhLTliYjAtYzYzNGQ1Yjg5MzNmXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" alt="The Murder Game"></div><h3>The Murder Game</h3><p>Sankara Da Premier • Action</p></a>
+            <a class="movie-card" data-title="The Big Boss" href="https://www.oshakurfilms.com/watch/the-big-boss" target="_blank" rel="noopener noreferrer"><div class="poster"><img src="https://m.media-amazon.com/images/S/pv-target-images/dd74393ae32ce7d3ef593d1fce9982d18d2a253f4188fc2ddbbd5d97cff51382.jpg" alt="The Big Boss"></div><h3>The Big Boss</h3><p>Yanga • Action</p></a>
+            <a class="movie-card" data-title="Drishyam 2" href="https://www.oshakurfilms.com/watch/drishyam-2" target="_blank" rel="noopener noreferrer"><div class="poster"><img src="https://m.media-amazon.com/images/M/MV5BMDIwNjYyZDctMGZhZS00YzUzLWFiZWItNjc3YTg5MDY5M2M1XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" alt="Drishyam 2"></div><h3>Drishyam 2</h3><p>Rocky Kimomo • Indian</p></a>
+            <a class="movie-card" data-title="Drishyam" href="https://www.oshakurfilms.com/watch/drishyam" target="_blank" rel="noopener noreferrer"><div class="poster"><img src="https://m.media-amazon.com/images/M/MV5BMDRlZWFkMjEtYmYyZi00MmE5LWIzMzUtYmM2N2M5Y2UxZDJjXkEyXkFqcGc@._V1_.jpg" alt="Drishyam"></div><h3>Drishyam</h3><p>Rocky Kimomo • Indian</p></a>
+            <a class="movie-card" data-title="Way of the Warrior Kid" href="https://www.oshakurfilms.com/watch/way-of-the-warrior-kid" target="_blank" rel="noopener noreferrer"><div class="poster"><img src="https://m.media-amazon.com/images/M/MV5BYTE0ZWE3MzgtOTgwYS00MDY4LTgyNWYtMjRiZGFlMjgzYzYyXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" alt="Way of the Warrior Kid"></div><h3>Way of the Warrior Kid</h3><p>Rocky Kimomo • Action</p></a>
+        </div>
+    </section>    
+
+    <section class="movie-section" id="originals">
+        <h2>Netflix Picks</h2>
+        <div class="movie-container">
+            <a class="movie-card" data-title="Stranger Things" href="https://www.netflix.com/title/80057281" target="_blank" rel="noopener noreferrer"><div class="poster"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=600&q=85" alt="Stranger Things"></div><h3>Stranger Things</h3><p>Sci-fi - Drama</p></a>
+            <a class="movie-card" data-title="Wednesday" href="https://www.netflix.com/title/81231974" target="_blank" rel="noopener noreferrer"><div class="poster"><img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=600&q=85" alt="Wednesday"></div><h3>Wednesday</h3><p>Mystery - Comedy</p></a>
+            <a class="movie-card" data-title="Bridgerton" href="https://www.netflix.com/title/80232398" target="_blank" rel="noopener noreferrer"><div class="poster"><img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=600&q=85" alt="Bridgerton"></div><h3>Bridgerton</h3><p>Romance - Drama</p></a>
+            <a class="movie-card" data-title="Squid Game" href="https://www.netflix.com/title/81040344" target="_blank" rel="noopener noreferrer"><div class="poster"><img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=600&q=85" alt="Squid Game"></div><h3>Squid Game</h3><p>Thriller - Drama</p></a>
+            <a class="movie-card" data-title="Money Heist" href="https://www.netflix.com/title/80192098" target="_blank" rel="noopener noreferrer"><div class="poster"><img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=600&q=85" alt="Money Heist"></div><h3>Money Heist</h3><p>Crime - Thriller</p></a>
+        </div>
+    </section>
+    <section class="movie-section" id="prime-video">
+        <h2>Prime Video Picks</h2>
+        <div class="movie-container">
+            <a class="movie-card" data-title="The Wheel of Time" href="https://www.amazon.com/s?k=The+Wheel+of+Time&i=instant-video" target="_blank" rel="noopener noreferrer"><div class="poster"><img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=600&q=85" alt="The Wheel of Time"></div><h3>The Wheel of Time</h3><p>Fantasy - Adventure</p></a>
+            <a class="movie-card" data-title="The Boys" href="https://www.amazon.com/s?k=The+Boys&i=instant-video" target="_blank" rel="noopener noreferrer"><div class="poster"><img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=600&q=85" alt="The Boys"></div><h3>The Boys</h3><p>Action - Superhero</p></a>
+            <a class="movie-card" data-title="Reacher" href="https://www.amazon.com/s?k=Reacher&i=instant-video" target="_blank" rel="noopener noreferrer"><div class="poster"><img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=600&q=85" alt="Reacher"></div><h3>Reacher</h3><p>Action - Thriller</p></a>
+            <a class="movie-card" data-title="Fallout" href="https://www.amazon.com/s?k=Fallout&i=instant-video" target="_blank" rel="noopener noreferrer"><div class="poster"><img src="https://images.unsplash.com/photo-1466611653911-95081537e5b7?auto=format&fit=crop&w=600&q=85" alt="Fallout"></div><h3>Fallout</h3><p>Sci-fi - Adventure</p></a>
+            <a class="movie-card" data-title="The Marvelous Mrs. Maisel" href="https://www.amazon.com/s?k=The+Marvelous+Mrs.+Maisel&i=instant-video" target="_blank" rel="noopener noreferrer"><div class="poster"><img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=600&q=85" alt="The Marvelous Mrs. Maisel"></div><h3>The Marvelous Mrs. Maisel</h3><p>Comedy - Drama</p></a>
+        </div>
+    </section>
+</main>
+
+<footer id="footer">
+    <h2>HBO<span>MAX</span></h2>
+    <p>© 2026 HBO-inspired website demonstration.</p>
+    <p>Independent practice project, not an official HBO website.</p>
+</footer>
+
+<script src="hbo.js"></script>
+</body>
+</html>
